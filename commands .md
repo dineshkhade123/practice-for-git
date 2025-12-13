@@ -152,12 +152,4 @@ Creates tibbu.txt file.
 Example Commits for These Files
 git add nibbu.txt
 
-Stages nibbu.txt.
 
-git commit -m "adding nibbu"
-
-Commits nibbu.txt with message.
-
-git commit -m "tibbu"
-
-Commits staged changes with message "tibbu".
